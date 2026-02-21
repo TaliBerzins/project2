@@ -1,0 +1,91 @@
+head {
+  
+  margin: 0; /* Removes default browser margin */
+}
+
+body{
+ margin-left: 150px;
+}
+
+.top-bar {
+    color: white; 
+  background-color: black;
+  width: calc(100% - 150px); /* Full width minus side bar */
+  height: 100px; 
+  position: relative; /* Keeps bar at top when scrolling */
+  top: 0;
+  display: flex; /* Allows for flexible layout of links */
+  align-items: center; /* Vertically centers the links */
+    justify-content: center; /* Aligns links to the right */
+}
+.side-bar{
+    color: rgb(3, 0, 0); /* Text color */
+  background-color: rgb(222, 5, 5);
+  width: 150px;
+  margin-top: 100px; /* Pushes bar to the bottom of the top bar */
+  height: calc(100% - 100px); /* Full height - margin */
+  position: fixed; /*  Keeps bar at left when scrolling */
+  top: 0;
+  left: 0;
+}
+
+
+
+.corner-image {
+    position: absolute; /* Positions the image relative to the container */
+    top: 0;            /* Aligns to the top edge */
+    left: 0;           /* Aligns to the left edge */
+}
+
+.nav-link {
+    margin-top: 50px; /* Makes links go to bottom of top bar */
+    margin-right: 150px; /* Creates space in between the links */
+    height: calc(100% - 50px); /* Full height - margin */
+    color: white; /* Text color */
+    text-decoration: none; /* Removes underline from links */
+    position : relative; /* Keeps links in the top bar */
+}
+
+
+.paragraph1 {
+    display:flex;
+    align-items:center;
+    justify-content: center;
+    font-size: 40px;
+     width: calc(100% - 150px); /* Full width minus side bar */
+     height: 150px;
+     font-family: 'Arial', sans-serif;
+     color: rgb(20, 3, 3);
+     
+}
+
+.paragraph2 {
+    margin-left: 60px; /* Pushes paragraph to the right of the side bar */
+    width: calc(50% - 200px); /* Full width minus side bar */
+     height: 150px;
+     font-family: 'Arial', sans-serif;
+     color: rgb(20, 3, 3);
+}
+
+
+
+.image-container {
+    display:flex;
+    align-items:center;
+    justify-content: center;
+    margin-left: 60%;
+    margin-top: 5%; /* Pushes container to the right of the side bar */
+    position: relative; /* Establishes the reference point for the absolute child */
+    width: 300px; /* Example width for the container */
+    height: 300px; /* Example height for the container */
+    border: 1px solid black; /* Optional: for visualizing the container boundary */
+}
+.positioned-image {
+   display:flex;
+    align-items:center;
+    justify-content: center;
+    position: absolute; /* Positions the image relative to its parent container */
+    top: 50px;          /* Example: 50 pixels from the top edge of the container */
+    left: 100px;        /* Example: 100 pixels from the left edge of the container */
+}
+
